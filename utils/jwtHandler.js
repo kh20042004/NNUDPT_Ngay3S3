@@ -10,10 +10,10 @@ const fs = require('fs')
 const path = require('path')
 
 // Đọc file khóa riêng RSA từ folder keys
-const privateKey = fs.readFileSync(path.join(__dirname, '../keys/private.key'), 'utf8')
+const privateKey = fs.readFileSync(path.join(__dirname, '../keys/private.pem'), 'utf8')
 
 // Đọc file khóa công khai RSA từ folder keys
-const publicKey = fs.readFileSync(path.join(__dirname, '../keys/public.key'), 'utf8')
+const publicKey = fs.readFileSync(path.join(__dirname, '../keys/public.pem'), 'utf8')
 
 module.exports = {
     /**
